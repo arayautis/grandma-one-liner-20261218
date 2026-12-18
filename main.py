@@ -11,7 +11,9 @@ import os
 
 # The joke is the household logic: the tin is labelled like a biscuit
 # rule, then the reason turns morbid into affectionate — he wanted to
-# stay close to the tea. "Love, Gran" keeps it a text she would send.
+# stay close to the tea. The sign-off "Love, Gran" is what makes it
+# read as her text rather than a caption, so it stays even though the
+# laugh itself lands on "tea", one beat before it.
 LINE = (
     "Grandad's ashes live in the biscuit tin marked DO NOT DUNK. "
     "He always wanted to stay close to the tea. Love, Gran"
